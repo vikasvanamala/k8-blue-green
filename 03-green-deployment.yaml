@@ -10,7 +10,7 @@ metadata:
     color: green
 
 spec:
-  replicas: 2
+  replicas: 4
   selector:
   # these labels are used to select pods
     matchLabels:
