@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 
 metadata: 
-  name: nginx
+  name: nginx-green
   # these are replica set labels
   labels:
     purpose: blue-green
